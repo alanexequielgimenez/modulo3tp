@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Proyecto Web II - Carrito</title>
+    <link rel="stylesheet" href="./dist/output.css" />
+  </head>
+  <body class="min-h-screen bg-slate-100 text-slate-800">
+    <header class="border-b border-slate-200 bg-white/90 backdrop-blur">
+      <nav class="mx-auto flex w-full max-w-6xl items-center justify-between px-4 py-4">
+        <div>
+          <p class="text-xs uppercase tracking-[0.2em] text-slate-500">Aplicaciones Web II</p>
+          <h1 class="text-xl font-black text-slate-900">Carrito de compras</h1>
+        </div>
+        <div class="flex items-center gap-3">
+          <a href="./index.html" class="boton-secundario">Seguir comprando</a>
+          <span class="relative inline-flex rounded-xl border border-slate-300 px-4 py-2 font-semibold text-slate-700">
+            Items
+            <span
+              id="badge-carrito"
+              class="absolute -right-2 -top-2 inline-flex h-6 min-w-6 items-center justify-center rounded-full bg-acento-500 px-1 text-xs font-bold text-white"
+            >
+              0
+            </span>
+          </span>
+        </div>
+      </nav>
+    </header>
+
+    <main class="mx-auto grid w-full max-w-6xl grid-cols-1 gap-6 px-4 py-8 lg:grid-cols-[2fr,1fr]">
+      <section>
+        <h2 class="mb-4 text-2xl font-black text-slate-900">Detalle del carrito</h2>
+        <section id="alerta" class="mb-4 hidden"></section>
+        <section id="contenedor-carrito" class="space-y-4"></section>
+      </section>
+
+      <aside class="tarjeta h-fit">
+        <h3 class="text-lg font-bold text-slate-900">Resumen</h3>
+
+        <label for="userId" class="mt-4 block text-sm font-semibold text-slate-700">User ID para la orden</label>
+        <input
+          id="userId"
+          type="text"
+          value="usuario-demo"
+          class="mt-2 w-full rounded-xl border border-slate-300 px-4 py-2 text-sm"
+          placeholder="Ej: alumno-01"
+        />
+
+        <div class="mt-4 rounded-xl bg-slate-100 p-4">
+          <p class="text-sm text-slate-600">Total a pagar</p>
+          <p id="total" class="text-2xl font-black text-slate-900">$0</p>
+        </div>
+
+        <button id="boton-comprar" class="boton-primario mt-5 w-full">Comprar</button>
+      </aside>
+    </main>
+
+    <script type="module" src="./js/cart.js"></script>
+  </body>
+</html>

@@ -1,0 +1,66 @@
+[
+  {
+    "id": "p1",
+    "nombre": "Notebook Pro 14",
+    "descripcion": "Notebook liviana para estudio y trabajo.",
+    "precio": 1250000,
+    "categoria": "tecnologia",
+    "imagen": "https://images.unsplash.com/photo-1496181133206-80ce9b88a853?auto=format&fit=crop&w=800&q=80"
+  },
+  {
+    "id": "p2",
+    "nombre": "Mouse Inalambrico",
+    "descripcion": "Mouse ergonomico con bateria recargable.",
+    "precio": 32000,
+    "categoria": "tecnologia",
+    "imagen": "https://images.unsplash.com/photo-1527814050087-3793815479db?auto=format&fit=crop&w=800&q=80"
+  },
+  {
+    "id": "p3",
+    "nombre": "Silla Ergonomica",
+    "descripcion": "Silla comoda con soporte lumbar.",
+    "precio": 215000,
+    "categoria": "hogar",
+    "imagen": "https://images.unsplash.com/photo-1580480055273-228ff5388ef8?auto=format&fit=crop&w=800&q=80"
+  },
+  {
+    "id": "p4",
+    "nombre": "Lampara LED Escritorio",
+    "descripcion": "Lampara con intensidad regulable.",
+    "precio": 28500,
+    "categoria": "hogar",
+    "imagen": "https://images.unsplash.com/photo-1513506003901-1e6a229e2d15?auto=format&fit=crop&w=800&q=80"
+  },
+  {
+    "id": "p5",
+    "nombre": "Remera Basica",
+    "descripcion": "Remera de algodon peinado.",
+    "precio": 18900,
+    "categoria": "indumentaria",
+    "imagen": "https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&fit=crop&w=800&q=80"
+  },
+  {
+    "id": "p6",
+    "nombre": "Buzo Oversize",
+    "descripcion": "Buzo de frisa con capucha.",
+    "precio": 46900,
+    "categoria": "indumentaria",
+    "imagen": "https://images.unsplash.com/photo-1618354691373-d851c5c3a990?auto=format&fit=crop&w=800&q=80"
+  },
+  {
+    "id": "p7",
+    "nombre": "Botella Termica 1L",
+    "descripcion": "Botella de acero inoxidable para todo el dia.",
+    "precio": 22900,
+    "categoria": "deportes",
+    "imagen": "https://images.unsplash.com/photo-1610666511373-4e5fbc53f13f?auto=format&fit=crop&w=800&q=80"
+  },
+  {
+    "id": "p8",
+    "nombre": "Mochila Urbana",
+    "descripcion": "Mochila resistente para facultad y oficina.",
+    "precio": 58900,
+    "categoria": "deportes",
+    "imagen": "https://images.unsplash.com/photo-1553062407-98eeb64c6a62?auto=format&fit=crop&w=800&q=80"
+  }
+]

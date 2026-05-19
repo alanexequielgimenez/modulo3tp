@@ -1,0 +1,50 @@
+[
+  {
+    "id": "ord-1779153268938-92",
+    "userId": "prueba-e2e",
+    "items": [
+      {
+        "productId": "p1",
+        "quantity": 1
+      }
+    ],
+    "total": 1250000,
+    "createdAt": "2026-05-19T01:14:28.938Z"
+  },
+  {
+    "id": "ord-1779153367427-566",
+    "userId": "usuario-demo",
+    "items": [
+      {
+        "productId": "p1",
+        "quantity": 1
+      }
+    ],
+    "total": 1250000,
+    "createdAt": "2026-05-19T01:16:07.427Z"
+  },
+  {
+    "id": "ord-1779154160467-387",
+    "userId": "usuario-demo",
+    "items": [
+      {
+        "productId": "p2",
+        "quantity": 1
+      },
+      {
+        "productId": "p3",
+        "quantity": 1
+      },
+      {
+        "productId": "p6",
+        "quantity": 1
+      },
+      {
+        "productId": "p8",
+        "quantity": 1
+      }
+    ],
+    "total": 352800,
+    "createdAt": "2026-05-19T01:29:20.467Z"
+  }
+]

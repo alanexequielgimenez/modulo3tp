@@ -1,0 +1,14 @@
+{
+  "name": "proyecto-web-client",
+  "version": "1.0.0",
+  "description": "Frontend vanilla JS + Tailwind para e-commerce academico",
+  "scripts": {
+    "dev": "tailwindcss -i ./src/input.css -o ./dist/output.css --watch",
+    "build": "tailwindcss -i ./src/input.css -o ./dist/output.css --minify"
+  },
+  "devDependencies": {
+    "autoprefixer": "^10.4.21",
+    "postcss": "^8.5.6",
+    "tailwindcss": "^3.4.14"
+  }
+}
